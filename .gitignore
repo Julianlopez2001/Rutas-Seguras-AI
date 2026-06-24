@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.venv/
+venv/
+env/
+ENV/
+
+# Node / Vite
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Databases / volumes
+*.db
+*.sqlite
+postgres_data/
+
+# Models / datasets
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
